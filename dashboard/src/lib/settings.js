@@ -10,7 +10,7 @@ export const DEFAULT_SETTINGS = {
   password: env.VITE_MQTT_PASSWORD || '',
   topicBase: env.VITE_TOPIC_BASE || 'solartracker',
   deviceId: env.VITE_DEVICE_ID || 'zhr-solar-01',
-  userName: env.VITE_USER_NAME || 'ZHR Team',
+  userName: env.VITE_USER_NAME || 'Solar Panel Tracking',
   demoMode: false,
   // Modul LDR umumnya: makin terang -> nilai AO makin KECIL (sesuai logika sketch asli).
   ldrInverted: true,
