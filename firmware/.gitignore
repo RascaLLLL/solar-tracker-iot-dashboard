@@ -1,0 +1,7 @@
+# kredensial WiFi / MQTT pribadi
+secrets.h
+# hasil "Sketch > Export Compiled Binary"
+build/
+*.bin
+*.elf
+*.map

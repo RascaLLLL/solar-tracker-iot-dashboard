@@ -1,0 +1,6 @@
+{
+  "version": "1.0.0",
+  "file": "firmware.bin",
+  "date": "2026-12-15",
+  "notes": "Rilis awal: MQTT telemetry, kontrol dashboard, Cloud OTA, Web OTA, ArduinoOTA."
+}
